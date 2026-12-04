@@ -2,18 +2,15 @@
 
 Aplicação web para acompanhar treinos, duração, sequência e aproveitamento mensal.
 
-## Abrir o projeto
+## 🌐 Abrir o projeto
 
-A interface principal está em [`index.html`](index.html).
+Clique aqui para usar o projeto no navegador:
 
-Para publicar no GitHub Pages:
+**[https://07yanx.github.io/workout-tracker/](https://07yanx.github.io/workout-tracker/)**
 
-1. Abra **Settings** do repositório.
-2. Acesse **Pages**.
-3. Em **Source**, selecione **Deploy from a branch**.
-4. Selecione a branch `main` e a pasta `/ (root)`.
+Não é necessário instalar nada.
 
-## Funcionalidades
+## ✨ Funcionalidades
 
 - calendário mensal interativo;
 - marcação e remoção de dias treinados;
@@ -23,3 +20,9 @@ Para publicar no GitHub Pages:
 - tema claro/escuro automático;
 - mascote Yan animado;
 - dados guardados em `localStorage` no navegador.
+
+## 🛠️ Tecnologias
+
+- HTML5
+- CSS3
+- JavaScript
