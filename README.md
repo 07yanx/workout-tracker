@@ -1,21 +1,25 @@
 # 🏋️ Meus Treinos
 
-Aplicação web pessoal para acompanhar a consistência nos treinos, registar dias concluídos, monitorizar sequências (streaks) e cronometrar sessões em tempo real.
+Aplicação web para acompanhar treinos, duração, sequência e aproveitamento mensal.
 
-## ✨ Funcionalidades
+## Abrir o projeto
 
-- **Métricas de Desempenho:** Acompanhamento de dias treinados, tempo total acumulado, sequência atual e melhor sequência[cite: 1, 3].
-- **Cronómetro de Treino:** Timer integrado (`00:00:00`) para registar a duração de cada sessão[cite: 1, 3].
-- **Calendário Interativo:** Visualização mensal para marcar e consultar os dias treinados[cite: 1, 3].
-- **Filtro Anual:** Alternância rápida entre anos (ex.: `2026`, `2027`)[cite: 1, 3].
-- **Interface Dark Mode:** Visual escuro com destaque em roxo e mascote animado[cite: 1, 3].
+A interface principal está em [`index.html`](index.html).
 
-## 🛠️ Tecnologias Utilizadas
+Para publicar no GitHub Pages:
 
-- HTML5
-- CSS3
-- JavaScript (`localStorage` e integração opcional com Claude storage)[cite: 3]
+1. Abra **Settings** do repositório.
+2. Acesse **Pages**.
+3. Em **Source**, selecione **Deploy from a branch**.
+4. Selecione a branch `main` e a pasta `/ (root)`.
 
-## 🚀 Como executar o projeto
+## Funcionalidades
 
-
+- calendário mensal interativo;
+- marcação e remoção de dias treinados;
+- duração manual ou por cronômetro;
+- estatísticas de dias, tempo e sequências;
+- gráficos de aproveitamento e tempo mensal;
+- tema claro/escuro automático;
+- mascote Yan animado;
+- dados guardados em `localStorage` no navegador.
