@@ -18,4 +18,4 @@ Aplicação web pessoal para acompanhar a consistência nos treinos, registar di
 
 ## 🚀 Como executar o projeto
 
-1. Clone este repositório:
+
